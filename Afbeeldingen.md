@@ -4,6 +4,8 @@ Onderzoek wat er gebeurt als plaatjes niet kunnen worden getoond. Chrome setting
 
 ## Medium 
 
+![Screenshot 2024-04-15 at 20 52 53](https://github.com/Jason2426/break-the-web/assets/143999883/dcefb206-803f-46b5-acc2-492ba4ae0887)
+
 DOMContentLoaded: 452 ms , Load: 550 ms
 
 ## NOS 
