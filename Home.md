@@ -2,10 +2,10 @@
 > Analyseer de verschillende metrics voor een Performance test met [Lighthouse](https://developer.chrome.com/docs/lighthouse) of [PageSpeed Insights](https://pagespeed.web.dev/). Lees per metric wat het is, wat het meet en hoe je het zou kunnen verbeteren. Bekijk welke Opportunities en Diagnostics zijn gevonden
 
 ## [Afbeeldingen]()
-> 
+> Onderzoek wat er gebeurt als plaatjes niet kunnen worden getoond.
 
 ## [Custom font / icon font test]()
->
+> Onderzoek wat er gebeurt als custom fonts niet kunnen worden geladen en/of getoond. Of dat een icon font niet goed werkt. Werkt de site nog naar behoren?
 
 
 ***
