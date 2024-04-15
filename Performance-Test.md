@@ -4,7 +4,7 @@
 > Mobile 
 <img width="418" alt="Screenshot 2024-04-15 at 12 14 16" src="https://github.com/Jason2426/break-the-web/assets/143999883/b6836af1-8215-4ebc-8e90-fc911e57fa7d">
 
-## Metrics 📊 
+# Metrics 📊 
 
 ### First contentful paint 1️⃣ 
 
@@ -55,3 +55,7 @@ De speed index meet hoe snel een webpagina zichtbaar wordt tijdens het laden
 * Lazy loading van afbeeldingen 
 
 * HTML & CSS optimaliseren
+
+# Diagnostics 
+
+<img width="500" alt="Screenshot 2024-04-15 at 13 11 30" src="https://github.com/Jason2426/break-the-web/assets/143999883/69eb2f5e-3fde-45e4-b73d-07fcc715bf50">
