@@ -44,6 +44,8 @@ CLS meet hoeveel de elementen op een webpagina tijdens het laden bewegen.
 
 * Geef vaste afmetingen aan afbeeldingen en video's
 
+* Gebruik CSS transitions in de plaats van animations 
+
 ### Speed Index 5️⃣ 
 
 De speed index meet hoe snel een webpagina zichtbaar wordt tijdens het laden
