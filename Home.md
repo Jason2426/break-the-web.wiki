@@ -2,20 +2,20 @@ Onderzoek met een groepje onstderstaande features. Dat betekent uitvogelen wat h
 
 # Performance 
 
-### Lighthouse 
+### Lighthouse 💡 
 > Desktop
 <img width="418" alt="Screenshot 2024-04-15 at 12 00 21" src="https://github.com/Jason2426/break-the-web/assets/143999883/8701d576-e85d-4304-9339-5c33ed30a822">
 
 > Mobile
 <img width="418" alt="Screenshot 2024-04-15 at 12 00 57" src="https://github.com/Jason2426/break-the-web/assets/143999883/0431a8e4-47df-4d5e-80d0-1f25e44e2e31">
 
+### PageSpeed Insights ⚡ 
 
+> Desktop
+<img width="418" alt="Screenshot 2024-04-15 at 12 03 40" src="https://github.com/Jason2426/break-the-web/assets/143999883/eab59c85-2f07-4da9-bdff-bd15988f792e">
 
-### PageSpeed Insights 
-
-Performance voor Desktop : 62% 
-
-Performance voor Mobiel : 57%
+> Mobile
+<img width="418" alt="Screenshot 2024-04-15 at 12 04 15" src="https://github.com/Jason2426/break-the-web/assets/143999883/25db6366-4b84-4312-93b5-a431473ee1e7">
 
 ## Metrics
 
