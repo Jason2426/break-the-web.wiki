@@ -7,3 +7,5 @@
 ### [What is TBT and how to improve](https://gtmetrix.com/total-blocking-time.html#:~:text=Total%20Blocking%20Time%20is%20highly,2%20Minimizing%20main%2Dthread%20work)
 
 ### [What is CLS and how to fix](https://nitropack.io/blog/post/fix-cls)
+
+### [What is Speed index and how to improve](https://nitropack.io/blog/post/google-page-speed-index#:~:text=TL%3BDR%3A%20The%20Lighthouse%20Speed,impact%20of%20third%2Dparty%20scripts.)
