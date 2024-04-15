@@ -10,8 +10,12 @@ DOMContentLoaded: 452 ms , Load: 550 ms
 
 ## NOS 
 
+<img width="400" src="https://github.com/Jason2426/break-the-web/assets/143999883/1746038d-d142-495a-b8ce-8e65fe093d8a">
+
 DOMContentLoaded: 195 ms, Load: 497 ms
 
 ## Reddit 
+
+<img width="400" src="https://github.com/Jason2426/break-the-web/assets/143999883/54657ffe-6f91-4c61-a5ad-f9a7123e02dd">
 
 DOMContentLoaded: 884 ms, Load: 1.47 s
