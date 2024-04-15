@@ -32,4 +32,6 @@ DOMContentLoaded: 884 ms, Load: 1.47 s
 
 Ik merk dat veel websites geen alt teksten schrijven voor images wat de toegankelijkheid eigenlijk makkelijk kan verbeteren, dus waarom zou je dit eigenlijk niet toepassen ookal is het slechts een hint van wat voor afbeelding er eigenlijk hoort te staan kan het de gebruiker helpen. 
 
+Medium en NOS gebruiken [Lazy Loading](https://developer.mozilla.org/en-US/docs/Web/Performance/Lazy_loading) wat de performance en de toegankelijkheid verbeterd. Dit zal ik ook proberen toe te passen in de aankomende sprint. 
+
 
