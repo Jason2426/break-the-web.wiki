@@ -1,4 +1,4 @@
-## [Performance test](https://github.com/Jason2426/break-the-web/wiki/Performance-Test)
+## [Performance test ](https://github.com/Jason2426/break-the-web/wiki/Performance-Test)
 > Analyseer de verschillende metrics voor een Performance test met [Lighthouse](https://developer.chrome.com/docs/lighthouse) of [PageSpeed Insights](https://pagespeed.web.dev/). Lees per metric wat het is, wat het meet en hoe je het zou kunnen verbeteren. Bekijk welke Opportunities en Diagnostics zijn gevonden
 
 ## [Afbeeldingen](https://github.com/Jason2426/break-the-web/wiki/Afbeeldingen)
