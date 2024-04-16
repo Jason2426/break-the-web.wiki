@@ -4,7 +4,7 @@
 ## [Afbeeldingen](https://github.com/Jason2426/break-the-web/wiki/Afbeeldingen)
 > Onderzoek wat er gebeurt als plaatjes niet kunnen worden getoond.
 
-## [Custom font / icon font test]()
+## [Custom font / icon font test](https://github.com/Jason2426/break-the-web/wiki/Custom-font---Icon-Font)
 > Onderzoek wat er gebeurt als custom fonts niet kunnen worden geladen en/of getoond. Of dat een icon font niet goed werkt. Werkt de site nog naar behoren?
 
 
