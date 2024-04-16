@@ -3,8 +3,12 @@
 
 ## Medium
 
-![Screenshot 2024-04-16 at 17 57 11](https://github.com/Jason2426/break-the-web/assets/143999883/0817c491-e839-46b1-b37a-a7f394f36f78)
+<img width="700" src="https://github.com/Jason2426/break-the-web/assets/143999883/0817c491-e839-46b1-b37a-a7f394f36f78">
 
 ## NOS 
 
+<img width="700" src="https://github.com/Jason2426/break-the-web/assets/143999883/94bd2d13-f147-46ed-87f0-87410ab26066">
+
 ## Reddit 
+
+<img width="700" src="https://github.com/Jason2426/break-the-web/assets/143999883/4de336a7-67bf-46fa-90a6-dde162e0c60e">
