@@ -30,6 +30,8 @@
 
 ## Conclusie
 
+Als custom fonts niet kunnen worden geladen 
+
 
 
 
