@@ -28,9 +28,7 @@
 
 <img width="700" alt="Screenshot 2024-04-17 at 11 40 06" src="https://github.com/Jason2426/break-the-web/assets/143999883/fac4db64-d92e-4655-b170-95b8b6885b51">
 
-## Conclusie 
-
-
+## Conclusie
 
 
 
