@@ -30,7 +30,7 @@
 
 ## Conclusie
 
-Als custom fonts niet kunnen worden geladen zal de performance van de website omhoog gaan. 
+Als custom fonts en font icons niet kunnen worden geladen zal de performance van de website omhoog gaan, er kunnen iconen missen die de gebruiker eigenlijk feedback zouden geven waardoor het misschien lastiger word voor de gebruiker om door de site te navigeren maar dit is bij deze drie sites niet het geval want er worden SVG's gebruikt als iconen. Eventueel zouden er fallback fonts kunnen worden ingeladen maar dat is ook niet het geval hier. 
 
 
 
