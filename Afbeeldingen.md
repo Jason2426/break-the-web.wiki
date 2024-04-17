@@ -28,7 +28,7 @@ Reddit is nog minder gebruikersvriendelijk als images disabled zijn dan verdwijn
 
 DOMContentLoaded: 884 ms, Load: 1.47 s
 
-### Opvallende dingen ❔ 
+### Conclusie  
 
 Ik merk dat veel websites geen alt teksten schrijven voor images wat de toegankelijkheid eigenlijk makkelijk kan verbeteren, dus waarom zou je dit eigenlijk niet toepassen ookal is het slechts een hint van wat voor afbeelding er eigenlijk hoort te staan kan het de gebruiker helpen. 
 
