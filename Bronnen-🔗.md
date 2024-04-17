@@ -10,5 +10,5 @@
 ## [What is CLS and how to fix 🚨 ](https://nitropack.io/blog/post/fix-cls)
 > Cumulative Layout Shift
 
-## [What is Speed index and how to improve ⚡ ](https://nitropack.io/blog/post/google-page-speed-index#:~:text=TL%3BDR%3A%20The%20Lighthouse%20Speed,impact%20of%20third%2Dparty%20scripts.)
+## [What is Speed index and how to reduce it ⚡ ](https://nitropack.io/blog/post/google-page-speed-index#:~:text=TL%3BDR%3A%20The%20Lighthouse%20Speed,impact%20of%20third%2Dparty%20scripts.)
 > Speed Index
