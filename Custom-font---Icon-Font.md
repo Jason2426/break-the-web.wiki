@@ -2,7 +2,7 @@
 
 1Blocker app op voor safari. 
 
-## Medium
+## Medium Ⓜ️ 
 
 >Fonts uit 
 <img width="700" alt="Screenshot 2024-04-17 at 11 34 44" src="https://github.com/Jason2426/break-the-web/assets/143999883/6429ae73-b280-4aec-b50b-c7eb98903c5d">
@@ -10,7 +10,7 @@
 > Fonts aan
 <img width="700" src="https://github.com/Jason2426/break-the-web/assets/143999883/0817c491-e839-46b1-b37a-a7f394f36f78">
 
-## NOS 
+## NOS 📰 
 
 > Fonts uit
 <img width="700" alt="Screenshot 2024-04-17 at 11 35 51" src="https://github.com/Jason2426/break-the-web/assets/143999883/0124b24e-c8e1-4a77-9723-d9843122ad2e">
@@ -18,7 +18,7 @@
 > Fonts aan
 <img width="700" src="https://github.com/Jason2426/break-the-web/assets/143999883/94bd2d13-f147-46ed-87f0-87410ab26066">
 
-## Reddit 
+## Reddit 💬 
 
 > Fonts uit
 <img width="700" alt="Screenshot 2024-04-17 at 11 37 16" src="https://github.com/Jason2426/break-the-web/assets/143999883/fbda9073-211a-4dbf-b18d-2306bb28eeb8">
@@ -26,7 +26,7 @@
 > Fonts aan
 <img width="700" src="https://github.com/Jason2426/break-the-web/assets/143999883/4de336a7-67bf-46fa-90a6-dde162e0c60e">
 
-## AD 
+## AD 🗞️ 
 
 <img width="700" alt="Screenshot 2024-04-17 at 11 40 06" src="https://github.com/Jason2426/break-the-web/assets/143999883/fac4db64-d92e-4655-b170-95b8b6885b51">
 
