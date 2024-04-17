@@ -42,9 +42,11 @@ CLS meet hoeveel de elementen op een webpagina tijdens het laden bewegen.
 
 **Hoe je de CLS zou kunnen verbeteren op je webpagina :** 
 
-* Geef vaste afmetingen aan afbeeldingen en video's
+* Geef vaste afmetingen aan afbeeldingen en video's!
 
 * Gebruik CSS transitions in de plaats van animations 
+
+* Lazy Loading 
 
 ### Speed Index 5️⃣ 
 
