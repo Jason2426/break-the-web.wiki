@@ -1,5 +1,3 @@
-# Bronnen
-
 ## [What is FCP and how to improve 🎨 ](https://nitropack.io/blog/post/first-contentful-paint-fcp#:~:text=TL%3BDR%3A%20First%20Contentful%20Paint,browser%20caching%2C%20and%20compress%20images.)
 
 ## [What is LCP and how to improve 🎨 ](https://www.hostinger.com/tutorials/largest-contentful-paint)
