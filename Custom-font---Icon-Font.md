@@ -3,6 +3,10 @@
 
 ## Medium
 
+>Fonts uit 
+<img width="700" alt="Screenshot 2024-04-17 at 11 33 31" src="https://github.com/Jason2426/break-the-web/assets/143999883/28504831-6fbc-4896-abeb-2091c678c113">
+
+> Fonts aan
 <img width="700" src="https://github.com/Jason2426/break-the-web/assets/143999883/0817c491-e839-46b1-b37a-a7f394f36f78">
 
 ## NOS 
