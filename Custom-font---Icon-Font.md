@@ -30,7 +30,11 @@
 
 ## Conclusie
 
-Als custom fonts en font icons niet kunnen worden geladen zal de performance van de website omhoog gaan maar er kunnen iconen missen die de gebruiker eigenlijk feedback zou geven waardoor het misschien lastiger word voor de gebruiker om door de site te navigeren, dit is bij deze drie sites gelukkig niet het geval want er worden SVG's gebruikt als iconen. Bepaalde fonts zijn specifiek gekozen voor bijvoorbeeld visually impaired (slechtzienden) en als deze dus niet kunnen worden geladen zal het dus lastiger worden voor deze mensen.
+Als custom fonts en font icons niet kunnen worden geladen zal de performance van de website verbeteren maar er kunnen iconen missen die de gebruiker eigenlijk feedback zou geven waardoor he lastiger word voor de gebruiker om door de site te navigeren, dit is bij deze drie sites gelukkig niet het geval want er worden SVG's gebruikt als iconen. Bepaalde fonts zijn soms ook specifiek gekozen voor bijvoorbeeld visually impaired (slechtzienden) en als deze dus niet kunnen worden geladen zal het dus lastiger worden voor dit soort mensen. 
+
+Hoe zou je dit kunnen oplossen? 
+
+Twee keer nadenken over het kiezen van een custom font. Is het toegankelijk voor iedereen en zal de performance van de website slechter worden ? 
 
 
 
