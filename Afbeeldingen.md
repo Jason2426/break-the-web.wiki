@@ -28,6 +28,9 @@ Reddit is nog minder gebruikersvriendelijk als images disabled zijn dan verdwijn
 
 DOMContentLoaded: 884 ms, Load: 1.47 s
 
+
+*** 
+
 ### Conclusie  
 
 Ik merk dat veel websites OOK NOS en Reddit geen alt teksten schrijven voor images wat de toegankelijkheid eigenlijk makkelijk zou kunnen verbeteren, het is iets simpels en het laat goede feedback achter voor de gebruiker ookal is het kort en simpel. ChatGPT kan goede alt teksten generen dus het is makkelijk om op te lossen. 
