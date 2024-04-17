@@ -30,7 +30,7 @@
 
 ## Conclusie
 
-Als custom fonts niet kunnen worden geladen 
+Als custom fonts niet kunnen worden geladen zal de performance van de website omhoog gaan. 
 
 
 
