@@ -63,3 +63,5 @@ De speed index meet hoe snel een webpagina zichtbaar wordt tijdens het laden
 # Diagnostics 
 
 <img width="500" alt="Screenshot 2024-04-15 at 13 11 30" src="https://github.com/Jason2426/break-the-web/assets/143999883/69eb2f5e-3fde-45e4-b73d-07fcc715bf50">
+
+Serve images in next gen formats, webp recommended 
