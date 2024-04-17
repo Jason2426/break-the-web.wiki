@@ -30,7 +30,7 @@
 
 ## Conclusie
 
-Als custom fonts en font icons niet kunnen worden geladen zal de performance van de website omhoog gaan, er kunnen iconen missen die de gebruiker eigenlijk feedback zouden geven waardoor het misschien lastiger word voor de gebruiker om door de site te navigeren maar dit is bij deze drie sites niet het geval want er worden SVG's gebruikt als iconen. Eventueel zouden er fallback fonts kunnen worden ingeladen maar dat is ook niet het geval hier. 
+Als custom fonts en font icons niet kunnen worden geladen zal de performance van de website omhoog gaan maar er kunnen iconen missen die de gebruiker eigenlijk feedback zou geven waardoor het misschien lastiger word voor de gebruiker om door de site te navigeren, dit is bij deze drie sites gelukkig niet het geval want er worden SVG's gebruikt als iconen. Bepaalde fonts zijn specifiek gekozen voor bijvoorbeeld visually impaired (slechtzienden) en als deze dus niet kunnen worden geladen zal het dus lastiger worden voor deze mensen.
 
 
 
